@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node src/app.js",
     "dev": "nodemon src/app.js",
-    "test": "node --import ./tests/env.js --experimental-test-module-mocks --test --test-concurrency=1 --test-force-exit --test-timeout=120000 tests/unit/*.test.js tests/api/*.test.js"
+    "test": "node --import ./tests/env.js --test --test-concurrency=1 --test-force-exit --test-timeout=120000 tests/unit/*.test.js tests/api/*.test.js"
   },
   "repository": {
     "type": "git",
