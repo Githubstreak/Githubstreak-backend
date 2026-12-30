@@ -35,4 +35,15 @@ npm-debug.log
 
 .DS_Store
 
+# Secrets and local environment files
 .env
+.env.*
+!.env.example
+
+# Local editor / agent settings
+.claude/
+.idea/
+.vscode/
+
+# One-off tools and binaries that do not belong in source control
+*.jar

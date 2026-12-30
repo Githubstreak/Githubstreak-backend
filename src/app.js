@@ -67,4 +67,9 @@ const startServer = async () => {
   }
 };
 
-startServer();
+// Tests import the Express app without binding a port or requiring live credentials.
+if (process.env.NODE_ENV !== "test") {
+  startServer();
+}
+
+export default app;
