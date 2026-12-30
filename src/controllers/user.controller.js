@@ -5,16 +5,7 @@ import {
 } from "../services/user.service.js";
 import { cacheTime } from "../utils/constants.js";
 import { Database } from "../lib/database.js";
-
-/**
- * Calculate earned freezes based on longest streak
- */
-const calculateEarnedFreezes = (longestStreak) => {
-  if (longestStreak >= 100) return 6; // 1 + 2 + 3
-  if (longestStreak >= 30) return 3; // 1 + 2
-  if (longestStreak >= 7) return 1;
-  return 0;
-};
+import { calculateEarnedFreezes } from "../utils/streak.js";
 
 export const getUserStats = async (req, res) => {
   const userId = req.auth?.userId || req.query.id;
